@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 **Commits:**
 
+- upgrade central-publishing to 0.12.0 from 0.11.0 ([435635b](https://github.com/networknt/yaml-rule-plugin/commit/435635bd69c5ba2c9190d788a4e920b7aaec1bb4)) (by Steve Hu)
 - upgrade to version 2.4.2 before release in patch branch ([88a48ab](https://github.com/networknt/yaml-rule-plugin/commit/88a48ab7d39ac6a375b22c48b7f8e0bed3545fd5)) (by Steve Hu)
 - upgrade jackson to 2.22.4 from 2.22.3 ([8163043](https://github.com/networknt/yaml-rule-plugin/commit/81630438cdb53f9ae3465a7abc5e4017cbfe82dd)) (by Steve Hu)
 
