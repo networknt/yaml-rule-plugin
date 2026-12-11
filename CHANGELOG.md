@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [2.4.2](https://github.com/networknt/yaml-rule-plugin/tree/2.4.2) (2026-12-11)
+
+**Commits:**
+
+- upgrade to version 2.4.2 before release in patch branch ([88a48ab](https://github.com/networknt/yaml-rule-plugin/commit/88a48ab7d39ac6a375b22c48b7f8e0bed3545fd5)) (by Steve Hu)
+- upgrade jackson to 2.22.4 from 2.22.3 ([8163043](https://github.com/networknt/yaml-rule-plugin/commit/81630438cdb53f9ae3465a7abc5e4017cbfe82dd)) (by Steve Hu)
+
 ## [2.4.1](https://github.com/networknt/yaml-rule-plugin/tree/2.4.1) (2026-10-11)
 
 **Commits:**
